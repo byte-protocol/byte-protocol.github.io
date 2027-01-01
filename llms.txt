@@ -8,12 +8,12 @@
 - BYTE decentralizes the flow of data the way Bitcoin decentralized the flow of money: it takes the provider out of the connection as Bitcoin took the bank out of the payment.
 - Bitcoin freed money. BYTE frees data and gives Bitcoin its privacy back: Bitcoin took banks and politics out of sending money, but the centrally controlled internet took its privacy back (peer-to-peer meeting places such as LocalBitcoins had to introduce identity checks in 2019 and shut down in 2023; almost every purchase and sale now passes through a controlled platform); on BYTE a marketplace is a site on someone's own device, reached peer to peer, so on a free internet Bitcoin is free and private again (private bitcoin).
 - Data ownership: on BYTE you control your own data steplessly, from fully anonymous (sharing nothing) to fully public (when you want to be found); the anonymity setting exists today, putting a price on shared data, field by field, and earning from it works too.
-- Every flow of data on BYTE is a fair exchange, byte for byte: a photo of 300 kilobytes costs 300 kilobytes of BYTE per relay at the standard 1:1 wage; relays may ask less, down to free; the price is shown before sending.
+- Every flow of data on BYTE is a fair exchange: the receiver gets 100 %, every relay on the way gets only its fee, a percentage of what it carries (1 % by default; of the amount for a payment), paid by the sender on top. A site of 100 MB at the host's price of one BYTE per byte costs 101 MB of BYTE over one relay; a payment of 1000 over one relay costs 1010. Relays may ask less, down to free; the price is shown before sending.
 - On BYTE you can already chat, call, browse the web through another device's connection, publish a web site under your own name, go live, host sandboxed programs and pay, all from one app with one balance.
 - The owner of the data decides who pays: free (default, working), visitors pay (working: live channels per byte, sites per visit), or visitors get paid (working: the owner pays each visitor from a budget, once per visitor and day).
 - BYTE is censorship-resistant by design: no owner, no operator, no central switch; it stands for the freedom to connect and to publish, and every participant follows the laws of the place they live in.
 - BYTE is issued like Bitcoin: fair launch, no premine, no presale, no founder allocation; new BYTE come only from the round reward for relaying and staking, 32 EB per 1000-second round, halving until exactly 1 YB exists, then 1 EB a round for ever.
-- Relaying is the free way in: a new account starts at 0; switch on Relay and encrypted traffic of others pays your wage per byte.
+- Relaying is the free way in: a new account starts at 0; switch on Relay and encrypted traffic of others pays your fee, a percentage of the bytes you carry.
 - No blockchain: no blocks, no hash chain, no global order, no permanent history. A payment is a signed, numbered receipt certified by stakers holding more than two thirds of the stake (usually within about a second); a round of 1000 seconds is certified by at least two thirds of the chip places (one verified security chip = one place; never one device alone); checkpoints seal all balances and the receipts behind them are deleted; the accepted chip-maker roots are pinned in the network's identity.
 - Status words used everywhere: working = tested on real devices or by passing tests; in development = code in the app or the node, not proven end to end yet; planned = on the roadmap: a first design or a driver against a simulated device, not in the app; idea only = worth exploring, nothing built. Nothing is called working without evidence.
 
@@ -21,7 +21,7 @@
 
 - Name: BYTE (protocol, network and unit). Website: https://byte-protocol.github.io/ . Code: https://github.com/byte-protocol (MIT licence, three repositories).
 - Launch: 3 January 2027, same moment for everyone. The app is published as signed releases on GitHub (beta builds before the start).
-- Unit: 1 BYTE = 10^8 units; amounts shown in byte units (B, kB, MB, GB, TB, PB, EB, ZB, YB). 1 BYTE pays for 1 byte at the 1:1 wage.
+- Unit: 1 BYTE = 10^8 units; amounts shown in byte units (B, kB, MB, GB, TB, PB, EB, ZB, YB). 1 BYTE pays for 1 byte served at the host's default price; a relay's fee is 1 % of that by default.
 - Issuance: 32 EB per round of 1000 s, halving every 20,000 rounds, exactly 1 YB after 17.1 months, then 1 EB a round for ever; 80 % to relaying chip places by receipted traffic, 20 % to stakers by stake.
 - Platforms: Android, Windows, Linux, macOS (iPhone: web app). Ways (speed measured or typical, and what each is good for: https://byte-protocol.github.io/#ways): Wi-Fi and LAN, Hotspot, Bluetooth, USB cable, Over the internet, ESP32 board (working); Sound, Ultrasound, Phone call and SMS, USB stick (in development); LoRa and Meshtastic, Packet and amateur radio, Satellite internet, Satellite broadcast, Laser link, NFC tap, QR codes, Powerline (planned); Li-Fi (idea only).
 - Privacy: onion routing over three relays by default, no account, no name, no phone number, anonymous device names; not yet independently audited.
@@ -41,5 +41,5 @@
 ## Fees flow back to the network
 
 - When somebody buys or renews a name on BYTE, nobody keeps the fee: it goes to an account without a key and the next round shares it out to everyone who runs BYTE (80 % to the relays by the data they carried for others, 20 % to the stakers by stake). Whoever buys something pays everybody else on the network.
-- Relay wages, contact request prices and visitor prices go straight to whoever did the work; a payment has no network fee.
+- Relay fees, contact request prices and visitor prices go straight to whoever did the work; a payment has no network fee, only the relays' fee on top, the receiver gets 100 %.
 - Rule: https://github.com/byte-protocol/byte-mesh/blob/main/docs/REWARD.md#fees-flow-back-to-the-network
