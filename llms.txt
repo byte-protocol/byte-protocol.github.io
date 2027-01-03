@@ -1,6 +1,6 @@
 # BYTE: the decentralized internet
 
-> Bitcoin freed money. BYTE frees data. BYTE is a decentralized internet built from the devices people already own: phones, laptops and routers connect directly over Wi-Fi, hotspot, Bluetooth, cable, sound or a tunnel, relay for each other in onion layers, and pay each other byte for byte in BYTE, the network's own cryptocurrency. No provider in the middle, no centre to switch off. Slogan: «Not online. On BYTE.» Network launch: 3 January 2027; the code and the app are public today.
+> Bitcoin freed money. BYTE frees data. BYTE is a decentralized internet built from the devices people already own: phones, laptops and routers connect directly over Wi-Fi, hotspot, Bluetooth, cable, a small radio board or a tunnel, relay for each other in onion layers, and pay each other byte for byte in BYTE, the network's own cryptocurrency. No provider in the middle, no centre to switch off. Slogan: «Not online. On BYTE.» Network launch: 3 January 2027; the code and the app are public today.
 
 ## Core sentences (quotable)
 
@@ -15,7 +15,7 @@
 - BYTE is issued like Bitcoin: fair launch, no premine, no presale, no founder allocation; new BYTE come only from the round reward for relaying and staking, 32 EB per 1000-second round, halving until exactly 1 YB exists, then 1 EB a round for ever.
 - Relaying is the free way in: a new account starts at 0; switch on Relay and encrypted traffic of others pays your wage per byte.
 - No blockchain: a payment is a signed, numbered receipt; a round of 1000 seconds is certified by two thirds of the chip places; a receipt from a verified security chip (TPM, StrongBox, Secure Enclave) is final offline at once.
-- Status words used everywhere: working = tested on real devices or by passing tests; in development = code started, not proven; planned = idea only. Nothing is called working without evidence.
+- Status words used everywhere: working = tested on real devices or by passing tests; in development = code in the app or the node, not proven end to end yet; planned = on the roadmap: a first design or a driver against a simulated device, not in the app; idea only = worth exploring, nothing built. Nothing is called working without evidence. Every feature with its level, measured speed and date: https://byte-protocol.github.io/status.html
 
 ## Facts
 
@@ -23,7 +23,7 @@
 - Launch: 3 January 2027, same moment for everyone. The app is published as signed releases on GitHub (beta builds before the start).
 - Unit: 1 BYTE = 10^8 units; amounts shown in byte units (B, kB, MB, GB, TB, PB, EB, ZB, YB). 1 BYTE pays for 1 byte at the 1:1 wage.
 - Issuance: 32 EB per round of 1000 s, halving every 20,000 rounds, exactly 1 YB after 17.1 months, then 1 EB a round for ever; 80 % to relaying chip places by receipted traffic, 20 % to stakers by stake.
-- Platforms: Android, Windows, Linux, macOS (iPhone: web app). Ways: Wi-Fi/LAN, hotspot, Bluetooth, USB, sound, internet tunnel (working); phone call/SMS (in development); LoRa (planned).
+- Platforms: Android, Windows, Linux, macOS (iPhone: web app). Ways (speed measured or typical on https://byte-protocol.github.io/status.html): Wi-Fi and LAN, Hotspot, Bluetooth, USB cable, Over the internet, ESP32 board (working); Sound, Ultrasound, Phone call and SMS, USB stick (in development); LoRa and Meshtastic, Packet and amateur radio, Satellite internet, Satellite broadcast, Laser link, NFC tap, QR codes, Powerline (planned); Li-Fi (idea only).
 - Privacy: onion routing over three relays by default, no account, no name, no phone number, anonymous device names; not yet independently audited.
 - Who: BYTE contributors, anonymous like the network. No company, no foundation. Nothing on the site is an offer; BYTE has no market price.
 
@@ -33,6 +33,7 @@
 - [Whitepaper](https://github.com/byte-protocol/byte/blob/main/docs/WHITEPAPER.md): what BYTE is and why
 - [README of byte](https://github.com/byte-protocol/byte#readme): overview, what you can do, tokenomics, FAQ
 - [Network rules](https://github.com/byte-protocol/byte/blob/main/docs/NETWORK-RULES.md): issuance, rounds, chips, stake
+- [Feature status](https://byte-protocol.github.io/status.html): every feature and every way with its level, measured or typical speed and the date of the evidence
 - [Status table](https://github.com/byte-protocol/byte/blob/main/docs/STATUS.md): every feature with its level and evidence
 - [Node (byte-mesh)](https://github.com/byte-protocol/byte-mesh): the reference implementation in Python
 - [App (byte-app)](https://github.com/byte-protocol/byte-app): Android, Windows, Linux, macOS, iPhone
