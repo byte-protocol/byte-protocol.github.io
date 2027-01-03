@@ -37,3 +37,9 @@
 - [Node (byte-mesh)](https://github.com/byte-protocol/byte-mesh): the reference implementation in Python
 - [App (byte-app)](https://github.com/byte-protocol/byte-app): Android, Windows, Linux, macOS, iPhone
 - [Releases](https://github.com/byte-protocol/byte-app/releases): signed builds
+
+## Fees flow back to the network
+
+- When somebody buys or renews a name on BYTE, nobody keeps the fee: it goes to an account without a key and the next round shares it out to everyone who runs BYTE (80 % to the relays by the data they carried for others, 20 % to the stakers by stake). Whoever buys something pays everybody else on the network.
+- Relay wages, contact request prices and visitor prices go straight to whoever did the work; a payment has no network fee.
+- Rule: https://github.com/byte-protocol/byte-mesh/blob/main/docs/REWARD.md#fees-flow-back-to-the-network
