@@ -14,7 +14,7 @@
 - BYTE is censorship-resistant by design: no owner, no operator, no central switch; it stands for the freedom to connect and to publish, and every participant follows the laws of the place they live in.
 - BYTE is issued like Bitcoin: fair launch, no premine, no presale, no founder allocation; new BYTE come only from the round reward for relaying and staking, 32 EB per 1000-second round, halving until exactly 1 YB exists, then 1 EB a round for ever.
 - Relaying is the free way in: a new account starts at 0; switch on Relay and encrypted traffic of others pays your wage per byte.
-- No blockchain: a payment is a signed, numbered receipt; a round of 1000 seconds is certified by two thirds of the chip places; a receipt from a verified security chip (TPM, StrongBox, Secure Enclave) is final offline at once.
+- No blockchain: no blocks, no hash chain, no global order, no permanent history. A payment is a signed, numbered receipt certified by stakers holding more than two thirds of the stake (usually within about a second); a round of 1000 seconds is certified by at least two thirds of the chip places (one verified security chip = one place; never one device alone); checkpoints seal all balances and the receipts behind them are deleted; the accepted chip-maker roots are pinned in the network's identity.
 - Status words used everywhere: working = tested on real devices or by passing tests; in development = code in the app or the node, not proven end to end yet; planned = on the roadmap: a first design or a driver against a simulated device, not in the app; idea only = worth exploring, nothing built. Nothing is called working without evidence. Every feature with its level, measured speed and date: https://byte-protocol.github.io/status.html
 
 ## Facts
